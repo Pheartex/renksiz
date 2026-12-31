@@ -15,7 +15,7 @@
 | ![The Bell Dragon spreading its wings under a rose window](images/boss-2.jpg) | ![The dragon breathing fire at the player](images/fight-2.jpg) |
 | ![The dragon waking up](images/boss-1.jpg) | ![A ring of fire sweeping across the arena](images/fight-1.jpg) |
 
-**Built with:** Unity 6, C#, Blender, Python
+**Built with:** Unity 6, C#, Blender, Python\
 **Made in:** December 2026
 
 The source code is private. This page is here to show the project.
